@@ -1415,6 +1415,30 @@ export const thingsToDo = [
   },
   // END THE SHOW VENUE
   {
+    "name": "McCallum Theatre",
+    "location": "Palm Desert",
+    "category": "Performing Arts & Entertainment",
+    "tags": [
+      "Art & Culture",
+      "Live Music",
+      "Broadway Musicals",
+      "Date Night"
+    ],
+    "featuredLabel": "Broadway in the Desert",
+    "isFavorite": true,
+    "isNew": true,
+    "bestFor": "Broadway musicals, concerts and a special night out",
+    "detail": "73000 Fred Waring Drive, Palm Desert. Check the theatre’s calendar and seating chart before booking.",
+    "website": "https://www.mccallumtheatre.org/all-shows/",
+    "websiteLabel": "Upcoming Shows & Tickets",
+    "maps": "https://www.google.com/maps/search/?api=1&query=McCallum+Theatre+73000+Fred+Waring+Drive+Palm+Desert",
+    "description": "A Palm Desert favorite for Broadway musicals, live music and a night that feels like an occasion. It’s one of our first picks when friends ask where to go for a show.",
+    "cardDescription": "Broadway musicals, concerts and an unforgettable night out in Palm Desert. Darcey shares why those first few rows are worth a look.",
+    "tip": "John and I recently saw The Who’s Tommy and Moulin Rouge! The Musical at the McCallum, and we sat in the first few rows for both. If you love feeling right in the middle of the action, that’s where I’d sit. You can catch the little expressions that don’t always read from farther back, and when the whole cast hits a big number, you feel it. Both shows felt Broadway-quality to us, and we left wanting more. My tip: check the seating chart when a show you love goes on sale. I’d aim for a few rows back near the center if you want that up-close feeling and still want to take in the whole stage.",
+    "image": "./assets/things-to-do/mccallum-theatre-dusk.webp",
+    "imageAlt": "The palm-lined entrance to the McCallum Theatre in Palm Desert, lit up at dusk"
+  },
+  {
     name: "Indian Canyons",
     location: "Palm Springs",
     category: "Hiking / Outdoors",
