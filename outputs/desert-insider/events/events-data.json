@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 25,
-  "lastChecked": "2026-12-04",
+  "revision": 26,
+  "lastChecked": "2026-12-05",
   "sync": {
     "enabled": true
   },
@@ -4424,6 +4424,75 @@
       "checkedAt": "2026-12-04",
       "timeLabel": "Doors at 7 p.m. Pacific",
       "scheduleNote": "Outdoor music and fireworks; see the organizer for admission details.",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-national-symphony-orchestra-ukraine-20270125",
+      "title": "National Symphony Orchestra of Ukraine",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.psphil.org/event/national-symphony-orchestra-of-ukraine",
+      "sourceName": "Palm Springs Friends of the Philharmonic",
+      "startDate": "2027-01-25",
+      "checkedAt": "2026-12-05",
+      "timeLabel": "7:30 PM PT",
+      "scheduleNote": "The presenter currently lists subscription access only.",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-san-diego-symphony-20270131",
+      "title": "San Diego Symphony",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.psphil.org/event/san-diego-symphony-orchestra-2027",
+      "sourceName": "Palm Springs Friends of the Philharmonic",
+      "startDate": "2027-01-31",
+      "checkedAt": "2026-12-05",
+      "timeLabel": "5 PM PT",
+      "scheduleNote": "The presenter currently lists subscription access only.",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-aj-mclean-20270203",
+      "title": "AJ McLean Presents Alexander James: The Better Man Tour",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.com/productions/aj-mclean/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-03",
+      "checkedAt": "2026-12-05",
+      "timeLabel": "8 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-minnesota-orchestra-20270205",
+      "title": "Minnesota Orchestra",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/minnesota-orchestra/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-05",
+      "checkedAt": "2026-12-05",
+      "timeLabel": "7:30 PM PT",
+      "scheduleNote": "The presenter currently lists subscription access only.",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-minnesota-orchestra-20270206",
+      "title": "Minnesota Orchestra",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/minnesota-orchestra/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-06",
+      "checkedAt": "2026-12-05",
+      "timeLabel": "7:30 PM PT",
+      "scheduleNote": "The presenter currently lists subscription access only.",
       "status": "scheduled"
     }
   ]
