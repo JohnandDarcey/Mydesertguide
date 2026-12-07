@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 26,
-  "lastChecked": "2026-12-05",
+  "revision": 27,
+  "lastChecked": "2026-12-07",
   "sync": {
     "enabled": true
   },
@@ -4493,6 +4493,19 @@
       "checkedAt": "2026-12-05",
       "timeLabel": "7:30 PM PT",
       "scheduleNote": "The presenter currently lists subscription access only.",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-rita-rudner-20270121",
+      "title": "Rita Rudner",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/rita-rudner-3/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-01-21",
+      "checkedAt": "2026-12-07",
+      "timeLabel": "7 PM PT",
       "status": "scheduled"
     }
   ]
