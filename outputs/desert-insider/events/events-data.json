@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 28,
+  "revision": 29,
   "lastChecked": "2026-12-08",
   "sync": {
     "enabled": true
@@ -4506,6 +4506,20 @@
       "startDate": "2027-01-21",
       "checkedAt": "2026-12-07",
       "timeLabel": "7 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "palm-springs-walk-of-the-inns-20261210",
+      "title": "Walk of the Inns",
+      "startDate": "2026-12-10",
+      "city": "Palm Springs",
+      "venue": "Palm Springs Art Museum, 101 Museum Drive",
+      "category": "Community",
+      "url": "https://palmspringspreferredsmallhotels.com/walk-of-the-inns-2026/",
+      "sourceName": "Palm Springs Preferred Small Hotels",
+      "checkedAt": "2026-12-08",
+      "timeLabel": "4–7 PM PT",
+      "scheduleNote": "Free, self-guided tour of decorated downtown inns. Pick up a map at the museum or start at the Palm Springs Woman’s Club, 314 S Cahuilla Rd. Some inns close at 6 PM.",
       "status": "scheduled"
     }
   ]
