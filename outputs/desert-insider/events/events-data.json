@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 27,
-  "lastChecked": "2026-12-07",
+  "revision": 28,
+  "lastChecked": "2026-12-08",
   "sync": {
     "enabled": true
   },
@@ -3001,12 +3001,12 @@
       "venue": "Sunnylands Center & Gardens",
       "category": "Wellness & outdoors",
       "sourceName": "Sunnylands",
-      "url": "https://sunnylands.org/event/bird-walk-2026-2027/",
+      "url": "https://sunnylands.org/event/sunnylands-center-gardens-closed-dec-10/",
       "startDate": "2026-12-10",
-      "checkedAt": "2026-11-16",
+      "checkedAt": "2026-12-08",
       "timeLabel": "8:45–9:45 AM PST",
-      "scheduleNote": "Free Thursday session in the published November–May series. No Thanksgiving session; outdoor programs may change with weather.",
-      "status": "scheduled"
+      "scheduleNote": "Canceled for December 10 only. Sunnylands Center & Gardens is closed to the public.",
+      "status": "canceled"
     },
     {
       "id": "christmas-with-clare-college-choir-20261210",
