@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 30,
-  "lastChecked": "2026-12-10",
+  "revision": 31,
+  "lastChecked": "2026-12-11",
   "sync": {
     "enabled": true
   },
@@ -4624,6 +4624,32 @@
       "startDate": "2027-02-21",
       "checkedAt": "2026-12-10",
       "timeLabel": "1 PM and 6:30 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-david-foster-katharine-mcphee-20270212",
+      "title": "An Intimate Evening with David Foster & Katharine McPhee",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "sourceName": "McCallum Theatre",
+      "url": "https://www.mccallumtheatre.org/productions/david-foster-katherine-mcphee/",
+      "startDate": "2027-02-12",
+      "checkedAt": "2026-12-11",
+      "timeLabel": "8 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-david-foster-katharine-mcphee-20270213",
+      "title": "An Intimate Evening with David Foster & Katharine McPhee",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "sourceName": "McCallum Theatre",
+      "url": "https://www.mccallumtheatre.org/productions/david-foster-katherine-mcphee/",
+      "startDate": "2027-02-13",
+      "checkedAt": "2026-12-11",
+      "timeLabel": "2 PM and 8 PM PT",
       "status": "scheduled"
     }
   ]
