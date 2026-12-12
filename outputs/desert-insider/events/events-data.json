@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 31,
-  "lastChecked": "2026-12-11",
+  "revision": 32,
+  "lastChecked": "2026-12-12",
   "sync": {
     "enabled": true
   },
@@ -4650,6 +4650,72 @@
       "startDate": "2027-02-13",
       "checkedAt": "2026-12-11",
       "timeLabel": "2 PM and 8 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-sergio-bernal-dance-company-20270209",
+      "title": "Sergio Bernal & Company",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Arts & culture",
+      "url": "https://www.mccallumtheatre.org/productions/sergio-bernal-dance-company/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-09",
+      "checkedAt": "2026-12-12",
+      "timeLabel": "7 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-les-ballets-trockadero-de-monte-carlo-20270223",
+      "title": "Les Ballets Trockadero de Monte Carlo",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Arts & culture",
+      "url": "https://www.mccallumtheatre.org/productions/les-ballets-trockadero-de-monte-carlo/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-23",
+      "checkedAt": "2026-12-12",
+      "timeLabel": "7 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-norm-lewis-cabaret-20270224",
+      "title": "McCallum Cabaret: Norm Lewis",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/norm-lewis-cabaret/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-24",
+      "checkedAt": "2026-12-12",
+      "timeLabel": "7 PM PT",
+      "scheduleNote": "Lobby reception begins at 6 PM PT.",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-london-symphony-orchestra-20270226",
+      "title": "London Symphony Orchestra",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/london-symphony-orchestra/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-26",
+      "checkedAt": "2026-12-12",
+      "timeLabel": "7:30 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-london-symphony-orchestra-20270227",
+      "title": "London Symphony Orchestra",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/london-symphony-orchestra/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-27",
+      "checkedAt": "2026-12-12",
+      "timeLabel": "7:30 PM PT",
       "status": "scheduled"
     }
   ]
