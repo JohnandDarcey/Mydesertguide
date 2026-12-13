@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 32,
-  "lastChecked": "2026-12-12",
+  "revision": 33,
+  "lastChecked": "2026-12-13",
   "sync": {
     "enabled": true
   },
@@ -4716,6 +4716,33 @@
       "startDate": "2027-02-27",
       "checkedAt": "2026-12-12",
       "timeLabel": "7:30 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-pacific-symphony-20270210",
+      "title": "Pacific Symphony",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/pacific-symphony-2/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-10",
+      "checkedAt": "2026-12-13",
+      "timeLabel": "7:30 PM PT",
+      "scheduleNote": "Presented by Palm Springs Friends of the Philharmonic. The venue currently lists subscription access only.",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-lucie-arnaz-sing-happy-20270211",
+      "title": "Lucie Arnaz: Sing Happy!",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/lucie-arnaz/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-02-11",
+      "checkedAt": "2026-12-13",
+      "timeLabel": "7 PM PT",
       "status": "scheduled"
     }
   ]
