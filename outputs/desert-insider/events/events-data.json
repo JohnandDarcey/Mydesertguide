@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 33,
-  "lastChecked": "2026-12-13",
+  "revision": 34,
+  "lastChecked": "2026-12-14",
   "sync": {
     "enabled": true
   },
@@ -4742,6 +4742,71 @@
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-11",
       "checkedAt": "2026-12-13",
+      "timeLabel": "7 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-paul-anka-5-20270303",
+      "title": "Paul Anka",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/paul-anka-5/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-03-03",
+      "checkedAt": "2026-12-14",
+      "timeLabel": "7 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-paul-anka-5-20270304",
+      "title": "Paul Anka",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/paul-anka-5/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-03-04",
+      "checkedAt": "2026-12-14",
+      "timeLabel": "7 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-patti-lupone-20270320",
+      "title": "Patti LuPone: Songs From a Hat",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/patti-lupone/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-03-20",
+      "checkedAt": "2026-12-14",
+      "timeLabel": "8 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-lang-lang-20270330",
+      "title": "Lang Lang",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/lang-lang/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-03-30",
+      "checkedAt": "2026-12-14",
+      "timeLabel": "7 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-audra-mcdonald-20270331",
+      "title": "Audra McDonald",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/audra-mcdonald/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-03-31",
+      "checkedAt": "2026-12-14",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     }
