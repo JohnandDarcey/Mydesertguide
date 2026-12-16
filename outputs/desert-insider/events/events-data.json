@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 35,
-  "lastChecked": "2026-12-15",
+  "revision": 36,
+  "lastChecked": "2026-12-16",
   "sync": {
     "enabled": true
   },
@@ -4977,6 +4977,72 @@
       "startDate": "2027-03-27",
       "checkedAt": "2026-12-15",
       "timeLabel": "2 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-losangeles-philharmonic-20270321",
+      "title": "Los Angeles Philharmonic",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/losangeles-philharmonic/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-03-21",
+      "checkedAt": "2026-12-16",
+      "timeLabel": "5 PM PT",
+      "scheduleNote": "The venue currently lists subscription access only.",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-joshua-bell-20270401",
+      "title": "Joshua Bell",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/joshua-bell/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-04-01",
+      "checkedAt": "2026-12-16",
+      "timeLabel": "7 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-chris-botti-20270402",
+      "title": "Chris Botti",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/chris-botti/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-04-02",
+      "checkedAt": "2026-12-16",
+      "timeLabel": "8 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-chris-botti-20270403",
+      "title": "Chris Botti",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/chris-botti/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-04-03",
+      "checkedAt": "2026-12-16",
+      "timeLabel": "8 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "mccallum-michael-feinstein-my-celebration-20270416",
+      "title": "Michael Feinstein: My Celebration",
+      "city": "Palm Desert",
+      "venue": "McCallum Theatre",
+      "category": "Music & entertainment",
+      "url": "https://www.mccallumtheatre.org/productions/michael-feinstein-my-celebration/",
+      "sourceName": "McCallum Theatre",
+      "startDate": "2027-04-16",
+      "checkedAt": "2026-12-16",
+      "timeLabel": "8 PM PT",
       "status": "scheduled"
     }
   ]
