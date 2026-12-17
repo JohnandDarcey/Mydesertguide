@@ -93,6 +93,34 @@ export const filters = [
 
 export const restaurants = [
   {
+    "name": "Wally’s Desert Turtle",
+    "location": "Rancho Mirage",
+    "category": "Fine Dining",
+    "tags": [
+      "Happy Hour",
+      "Date Night",
+      "Fine Dining",
+      "Wine"
+    ],
+    "address": "71775 Highway 111, Rancho Mirage, CA 92270",
+    "phone": "760-568-9321",
+    "description": "A beautiful Rancho Mirage dining room, a bar made for people-watching, and a happy hour worth dressing up for.",
+    "tip": "John and I went to Wally’s for the first time and grabbed seats at the bar. We loved the happy hour, the food, and the wine selection. The whole room is beautiful, but the bar is where I’d sit again. It’s great for people-watching, and dressing up is half the fun here. It just fits the room.",
+    "bestFor": "A dress-up date night, a seat at the bar, and a glass of wine",
+    "happyHour": "The restaurant lists all-night happy hour in the Sahara Lounge & Bar. Check the current bar menu before you go.",
+    "website": "https://www.wallysdesertturtle.com/",
+    "menu": "https://www.wallysdesertturtle.com/the-bar",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Wally%27s%20Desert%20Turtle%2071775%20Highway%20111%20Rancho%20Mirage%20CA",
+    "image": "https://images.squarespace-cdn.com/content/v1/66c3c6955dc0db4147de1cbc/1767046585645-XY8QQDL8VL7R4NOZRKOR/Two%2BCocktails%2Bat%2Bthe%2BBar%2B-%2BWally%27s%2BDesert%2BTurtle.jpg?format=1500w",
+    "imageAlt": "Two cocktails on the bar at Wally’s Desert Turtle",
+    "photoCredit": {
+      "label": "Photo courtesy of Wally’s Desert Turtle",
+      "url": "https://www.wallysdesertturtle.com/the-bar"
+    },
+    "isNew": true,
+    "isFavorite": false
+  },
+  {
     name: "Lulu",
     location: "Palm Springs",
     category: "Modern American",
