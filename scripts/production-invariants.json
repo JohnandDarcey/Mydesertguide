@@ -116,7 +116,7 @@
     "netlify/functions/lead-submit.mjs": "276a300ef4a8e286c3f9a625b74cbd9451dbde403f824483420d1800dc805819",
     "netlify/functions/leads-recent.mjs": "611c01d204bf28b6dd98f7207f408ac3b4a81fe1799c4dc27ea49207ad684641",
     "netlify/functions/newsletter-signup.mjs": "241d9cef53749fec2e6e60910e0f2c75a4547299d4d49c2c569fe374c00fa7ce",
-    "outputs/desert-insider/analytics-config.js": "c0f6c86f1dc578bece43c5df103a704e8d1957cf8831cda880840edefdcb5330",
+    "outputs/desert-insider/analytics-config.js": "1f3107bb7366f8f69bbfbe2d71cfe4d8661b4aed4bc9e2bf67723d5144d3cdd2",
     "outputs/desert-insider/analytics.js": "80f10937bd843650be05729a65da63cbd5f40b7205381d4408078d6e9c018ce5",
     "outputs/desert-insider/ask-darcey.js": "7fc508b004cb84ff3fa8bfe14087392c3faaf4fac8239ac075222999fc4b62d7",
     "outputs/desert-insider/newsletter-signup.js": "a55a1b33bdd17644c4b7e6b8c64e13fa96332279e5ee93138a4e2e654dad27d2",
