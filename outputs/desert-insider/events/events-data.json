@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 40,
-  "lastChecked": "2026-12-25",
+  "revision": 41,
+  "lastChecked": "2026-12-26",
   "sync": {
     "enabled": true
   },
@@ -3659,7 +3659,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/howie-mandel/",
       "startDate": "2026-12-27",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4114,7 +4114,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/michael-feinstein-new-year-eve/",
       "startDate": "2026-12-31",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "7 PM PT",
       "status": "scheduled",
       "scheduleNote": "Celebratory countdown at 9 PM PT."
@@ -4167,7 +4167,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jeffrey-siegel-chopin-in-paris/",
       "startDate": "2027-01-10",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "3 PM PT",
       "status": "scheduled"
     },
@@ -4259,7 +4259,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-piano-guys/",
       "startDate": "2027-01-22",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4272,7 +4272,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-piano-guys/",
       "startDate": "2027-01-23",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4298,7 +4298,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/ballet-hispanico-2/",
       "startDate": "2027-01-27",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4325,7 +4325,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/dutch-tenor/",
       "startDate": "2027-01-30",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4452,7 +4452,7 @@
       "url": "https://www.psphil.org/event/san-diego-symphony-orchestra-2027",
       "sourceName": "Palm Springs Friends of the Philharmonic",
       "startDate": "2027-01-31",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "5 PM PT",
       "scheduleNote": "Preconcert talk at 4 PM PT. The presenter lists subscription-only access; subscription series sold out.",
       "status": "scheduled"
@@ -4507,7 +4507,7 @@
       "url": "https://www.mccallumtheatre.org/productions/rita-rudner-3/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-01-21",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
