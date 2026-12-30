@@ -1467,6 +1467,36 @@ export const thingsToDo = [
     "imageAlt": "The palm-lined entrance to the McCallum Theatre in Palm Desert, lit up at dusk"
   },
   {
+    "name": "Mary Pickford Theater",
+    "location": "Cathedral City",
+    "category": "Cinema & Entertainment",
+    "tags": [
+      "Movies",
+      "Date Night",
+      "Family",
+      "Entertainment"
+    ],
+    "featuredLabel": "Movie Night",
+    "bestFor": "A movie night, family outing or an indoor escape from the desert heat",
+    "address": "36850 Pickfair Street, Cathedral City, CA 92234",
+    "phone": "760-328-7100",
+    "detail": "First-run movies, reserved reclining seats, house-made ice cream, pizza, beer and wine. Check showtimes and reserve seats online.",
+    "website": "https://www.dplaceentertainment.com/theater-showtimes/x0lye-mary-pickford-theater-is-dplace/",
+    "websiteLabel": "Showtimes & Tickets",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Mary+Pickford+Theater+36850+Pickfair+Street+Cathedral+City+CA",
+    "directionsLabel": "Directions",
+    "description": "First-run movies, plush reclining seats and more than just popcorn, right in the heart of downtown Cathedral City.",
+    "cardDescription": "First-run movies, plush reclining seats and more than just popcorn, right in the heart of downtown Cathedral City.",
+    "tip": "Make a proper date night of it! Choose your seats online, settle into a recliner and enjoy a glass of wine, pizza or a scoop of house-made ice cream. It’s also a great way to escape the desert heat on a summer afternoon.",
+    "image": "./assets/things-to-do/mary-pickford-theater.webp",
+    "imageAlt": "Mary Pickford Theater’s illuminated marquee and neon tower at dusk in downtown Cathedral City",
+    "isNew": true,
+    "photoCredit": {
+      "label": "Photo courtesy of Visit Greater Palm Springs",
+      "url": "https://www.visitgreaterpalmsprings.com/blog/post/stellar-events-in-cathedral-city/"
+    }
+  },
+  {
     name: "Indian Canyons",
     location: "Palm Springs",
     category: "Hiking / Outdoors",

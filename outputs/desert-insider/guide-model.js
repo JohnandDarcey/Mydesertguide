@@ -161,9 +161,9 @@ function experienceTypes(item, category) {
       )
     ) experiences.push("Arts & Culture");
     if (["Indian Canyons", "Tahquitz Canyon", "The Living Desert", "Desert View Loop / Palm Springs Aerial Tramway", "Sunnylands"].includes(item.name)) experiences.push("Desert Experiences");
-    if (searchable.includes("sports & entertainment") || searchable.includes("holiday event") || searchable.includes("street fair") || searchable.includes("live music")) experiences.push("Entertainment");
+    if (searchable.includes("sports & entertainment") || searchable.includes("cinema & entertainment") || searchable.includes("holiday event") || searchable.includes("street fair") || searchable.includes("live music")) experiences.push("Entertainment");
     if (item.name === "VillageFest") experiences.push("Markets & Local Life");
-    if (["The Living Desert", "Palm Springs Air Museum", "Coachella Valley Firebirds", "Palm Springs Festival of Lights Parade", "VillageFest"].includes(item.name)) experiences.push("Family");
+    if (["The Living Desert", "Palm Springs Air Museum", "Coachella Valley Firebirds", "Palm Springs Festival of Lights Parade", "VillageFest", "Mary Pickford Theater"].includes(item.name)) experiences.push("Family");
   }
 
   if (category.slug === "shopping") {
