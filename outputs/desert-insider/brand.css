@@ -238,3 +238,25 @@ h1,h2,h3,h4,h5,h6{color:var(--brand-teal)}
  .site-header .guide-section-menu nav a{display:block!important;color:#0b6e76;font-size:11px;line-height:1.5;letter-spacing:0;text-transform:none;padding:11px 12px;border-radius:9px;text-decoration:none}
  .site-header .guide-section-menu nav a:hover,.site-header .guide-section-menu nav a:focus-visible{background:#a2e8eb;color:#084146}
 }
+
+/* The only visible photography-credit control on ordinary Guide pages. */
+:is(.home-footer,.site-footer,.ask-footer) a.footer-photo-credits {
+  font:400 10px/1.4 'Plus Jakarta Sans',Arial,sans-serif;
+  color:#c7dfe0; text-transform:none; letter-spacing:0;
+  text-decoration:underline; text-underline-offset:2px; white-space:nowrap;
+}
+:is(.home-footer,.site-footer,.ask-footer) a.footer-photo-credits:hover {color:#fff}
+.photo-credits-separator {font-size:10px;opacity:.75;margin-inline:3px}
+.representative-photo-note {font-size:.75rem;color:#526362;margin-top:8px}
+.photo-credits-page {max-width:1000px;margin-inline:auto;padding-bottom:48px}
+.photo-credits-intro {margin:32px 0 24px}
+.photo-credits-intro h1 {font-size:clamp(2rem,5vw,3rem);margin:0;color:#0b6e76;letter-spacing:-.035em}
+.photo-credits-intro p {max-width:70ch;line-height:1.65}
+.photo-credit-group {padding:18px 0;margin:0}
+.photo-credit-group h2 {font-size:1.3rem;margin:0 0 12px;color:#0b6e76}
+.photo-credit-list {list-style:none;padding:0;margin:0;display:grid;gap:0}
+.photo-credit-list li {scroll-margin-top:110px;border-top:1px solid #e5eceb;padding:12px 0;display:grid;gap:4px}
+.photo-credit-list li strong {font-size:1rem}
+.photo-credit-list li span {font-size:.85rem;line-height:1.6;color:#465f60}
+.photo-credit-list li a {color:#0b6e76;text-decoration:underline;text-underline-offset:2px}
+.photo-credit-list li:target {background:#f3f9f8;padding-inline:12px;border-radius:8px}

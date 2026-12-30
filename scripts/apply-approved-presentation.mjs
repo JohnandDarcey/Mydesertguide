@@ -16,10 +16,10 @@ async function files(dir) {
   }
   return result;
 }
-const shared = `<link rel="stylesheet" href="/brand.css?v=20261107-solcal">
+const shared = `<link rel="stylesheet" href="/brand.css?v=20261230-discreet-credits">
 <link rel="stylesheet" href="/guide-header.css?v=20261107-solcal">
 <script src="/guide-header.js?v=20261107-solcal" defer></script>
-<script src="/photo-credits.js?v=20261107-solcal" defer></script>`;
+<script src="/photo-credits.js?v=20261230-discreet-credits" defer></script>`;
 const homepage = await fs.readFile(new URL('index.html',root),'utf8');
 const pixel = homepage.match(/<!-- begin Follow Up Boss Pixel -->[\s\S]*?<!-- end Follow Up Boss Pixel -->/)?.[0];
 if(!pixel?.includes('<script'))throw new Error('Production Follow Up Boss Pixel missing');
@@ -27,7 +27,7 @@ const approvedGolf=await fs.readFile(new URL('golf/index.html',source),'utf8');
 const sharedHeader=approvedGolf.match(/<header class="site-header mdg-header"[\s\S]*?<\/header>/)?.[0];
 const sharedFooter=approvedGolf.match(/<footer class="site-footer"[\s\S]*?<\/footer>/)?.[0];
 if(!sharedHeader||!sharedFooter)throw new Error('Approved guide masthead/footer missing');
-const sportsRoutes=['sports/index.html',...allPlaces.filter(place=>place.categorySlug==='sports').map(place=>`place/${place.slug}/index.html`)];
+const sportsRoutes=['photo-credits/index.html','sports/index.html',...allPlaces.filter(place=>place.categorySlug==='sports').map(place=>`place/${place.slug}/index.html`)];
 const entries=(await files(source)).map(file=>({file,relative:path.relative(source.pathname,file.pathname),generated:false}));
 for(const relative of sportsRoutes)if(!entries.some(entry=>entry.relative===relative))entries.push({file:new URL(relative,root),relative,generated:true});
 const sportsNav='<a href="/sports/" data-category-link data-category-name="Sports" data-category-slug="sports">Sports</a>';
@@ -49,7 +49,23 @@ for(const {file,relative,generated} of entries) {
     body=body.replace(/<header class="site-header"[\s\S]*?<\/header>/,sharedHeader).replace(/<footer class="site-footer"[\s\S]*?<\/footer>/,sharedFooter);
   }
   body=body.replace(/<nav\b[^>]*aria-label="(?:Primary guide navigation|Complete guide navigation|Guide categories)"[^>]*>[\s\S]*?<\/nav>/g,nav=>nav.includes('href="/sports/"')?nav:nav.replace(thingsNav,thingsNav+sportsNav));
-  if(relative==='index.html')body=body.replace('app.js?v=20261108-next-days','app.js?v=20261108-next-days-sports-mood-lakers-photo');
+  if(relative==='index.html')body=body.replace('app.js?v=20261108-next-days','app.js?v=20261108-next-days-sports-mood-lakers-photo-credits');
+  body=body.replace(/<a\b[^>]*class="photo-credit"[^>]*>[\s\S]*?<\/a>/g,'');
+  // Add one compact, accessible footer text link; place pages link to their own credit entry.
+  if(relative!=='index.html') {
+    const slug=relative.match(/^place\/([^/]+)\/index\.html$/)?.[1];
+    const creditPath=slug&&allPlaces.some(p=>p.slug===slug&&p.photoCredit) ? '/photo-credits/#'+slug : '/photo-credits/';
+    const link=` <span class="photo-credits-separator" aria-hidden="true">·</span> <a class="footer-photo-credits" href="${creditPath}">Photo credits</a>`;
+    body=body.replace(/<footer\b[^>]*>[\s\S]*?<\/footer>/g,footer=>{
+      if(footer.includes('class="footer-photo-credits"'))return footer;
+      if(footer.includes('class="footer-legal"'))return footer.replace(/(<p class="footer-legal">[\s\S]*?)(<\/p>)/,(_,start,end)=>start+link+end);
+      return footer.replace(/(<p>[^<]*SolCal Properties)(<\/p>)/,(_,start,end)=>start+link+end);
+    });
+  }
+  // The World Market photo depicts another actual location. Keep this fact visible
+  // in the detail description, without a photo overlay or false local attribution.
+  body=body.replace(/(<img\b[^>]*world-market-interior-elmwood\.jpg[^>]*alt=")[^"]*(")/g,'$1Representative World Market interior in Elmwood, Louisiana$2');
+  if(relative==='place/world-market/index.html')body=body.replace(/(<p class="place-deck">[\s\S]*?<\/p>)/,'$1<p class="representative-photo-note">Representative store interior in Elmwood, Louisiana.</p>');
   for(const tag of original.matchAll(/<script\b[^>]*src="([^"]+)"[^>]*><\/script>/g)) {
     const src=tag[1].split('?')[0];
     if(/analytics|site-features|newsletter-signup|ask-darcey\.js|directory\.js/.test(src)&&!body.includes(src))body=body.replace('</body>',tag[0]+'\n</body>');

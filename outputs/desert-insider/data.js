@@ -888,6 +888,11 @@ export const shopping = [
       "A fun Palm Springs stop for unique home pieces, host gifts, pantry finds and small treasures you did not know you needed.",
     tip: "World Market is one of my favorite places in Palm Springs for unique home decor, furniture, gourmet foods, gifts and entertaining essentials from around the world, all at surprisingly approachable prices. Whether you are decorating a new home, refreshing your patio or picking up a thoughtful hostess gift, there is always something interesting to discover. I especially love visiting during the holidays, when the seasonal displays are full of one-of-a-kind finds.",
     image: "./assets/shopping/world-market-interior-elmwood.jpg",
+    imageAlt: "Representative World Market interior in Elmwood, Louisiana, photographed by Infrogmation",
+    photoCredit: {
+      label: "World Market interior, Elmwood, Louisiana (July 7, 2025) — Infrogmation, CC BY-SA 4.0",
+      url: "https://commons.wikimedia.org/wiki/File:World_Market_Elmwood_Louisiana_7_July_2025_-_4.jpg",
+    },
     isNew: true,
   },
 ];
@@ -1593,6 +1598,10 @@ export const thingsToDo = [
     "tip": "We love this venue: great shows, amazing talent, and in our experience, not a bad seat in the house. We've been in floor seats, loge seats and even the last row in the upper deck. Every seat has been wonderful, but the loge is our favorite. The tribute bands are amazing, and so are the headliners. Don't miss dinner before the show or drinks afterward at The Steakhouse!",
     "image": "./assets/things-to-do/the-show-venue-photo.png",
     "imageAlt": "Audience and live performance inside The Show at Agua Caliente Rancho Mirage",
+    "photoCredit": {
+      "label": "Photo courtesy of Agua Caliente Casinos",
+      "url": "https://www.aguacalientecasinos.com/entertainment/rancho-mirage-shows/the-show/"
+    },
     "isNew": true
   },
   // END THE SHOW VENUE

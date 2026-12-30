@@ -1,4 +1,4 @@
-const CACHE_NAME = "darceys-guide-v31-lakers-photo";
+const CACHE_NAME = "darceys-guide-v32-discreet-credits";
 const APP_SHELL = [
   "/",
   "/events/",

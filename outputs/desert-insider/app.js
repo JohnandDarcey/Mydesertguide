@@ -12,7 +12,7 @@ import {
   spaBeauty,
   sports,
   thingsToDo,
-} from "./data.js?v=20261230-sports-mood-lakers-photo";
+} from "./data.js?v=20261230-sports-mood-lakers-photo-credits";
 
 const app = document.querySelector("#app");
 
@@ -1056,7 +1056,7 @@ function render() {
           <a href="tel:${realtorProfile.phoneHref}">Call Darcey</a>
           <a href="mailto:${realtorProfile.email}">Email Darcey</a>
         </div>
-        <p class="home-footer-legal">${realtorProfile.fullName} · ${realtorProfile.dre} · ${realtorProfile.brokerage}</p>
+        <p class="home-footer-legal">${realtorProfile.fullName} · ${realtorProfile.dre} · ${realtorProfile.brokerage} <span class="photo-credits-separator" aria-hidden="true">·</span> <a class="footer-photo-credits" href="/photo-credits/">Photo credits</a></p>
       </footer>
     </main>
   `;

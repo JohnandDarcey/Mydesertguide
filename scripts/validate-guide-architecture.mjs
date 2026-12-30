@@ -117,7 +117,7 @@ if (!homepageData.includes("Curated by") || !homepageData.includes("Palm Springs
 if (!homepage.includes("app.js?v=20261108-next-days") || !homepageApp.includes("data.js?v=20261230-sports-mood")) {
   throw new Error("Homepage lead-engine or Spa & Beauty cache-busting versions are missing.");
 }
-if (!homepage.includes("styles.css?v=20261107-solcal-events") || !homepageServiceWorker.includes("darceys-guide-v31-lakers-photo")) {
+if (!homepage.includes("styles.css?v=20261107-solcal-events") || !homepageServiceWorker.includes("darceys-guide-v32-discreet-credits")) {
   throw new Error("Homepage real-estate layout cache-busting versions are missing.");
 }
 if (!homepageStyles.includes(".darcey-cta-photo") || !homepageStyles.includes("position: absolute")) {
@@ -231,14 +231,15 @@ for (const [slug, markers] of hikingPicks) {
 }
 const sportsCategory = categoryDefinitions.find(category => category.slug === "sports");
 const sportsPage = await read("sports/index.html");
+const photoCreditsPage = await read("photo-credits/index.html");
 for (const slug of ["the-american-express","bnp-paribas-open","coachella-valley-firebirds","coachella-valley-lakers"]) {
   if (!sportsCategory.places.find(place => place.slug === slug) || !sportsPage.includes(`href="/place/${slug}/"`)) throw new Error(`Sports category missing ${slug}`);
   if (allPlaces.filter(place => place.slug === slug).length !== 1) throw new Error(`Duplicate sports place ${slug}`);
 }
-for (const marker of ["Zac Brown Band","Barenaked Ladies and Train","Events Calendar","/sports/","CC BY 2.0","CC BY 3.0"]) {
+for (const marker of ["Zac Brown Band","Barenaked Ladies and Train","Events Calendar","/sports/","/photo-credits/"]) {
   if(!sportsPage.includes(marker))throw new Error(`Sports page missing ${marker}`);
 }
-for (const [slug, markers] of [["the-american-express",["January 21–24, 2027","Zac Brown Band","Barenaked Ladies followed by Train","Official Tickets","Spectator &amp; Concert FAQ"]],["bnp-paribas-open",["February 28–March 14, 2027","Free Family Day","Daily Match Schedule","Official Tickets"]],["coachella-valley-lakers",["NBA G League","Acrisure Arena","Single Game Tickets","Official Game Schedule","coachella-valley-lakers-opener.webp","Used with permission."]]]) {
+for (const [slug, markers] of [["the-american-express",["January 21–24, 2027","Zac Brown Band","Barenaked Ladies followed by Train","Official Tickets","Spectator &amp; Concert FAQ"]],["bnp-paribas-open",["February 28–March 14, 2027","Free Family Day","Daily Match Schedule","Official Tickets"]],["coachella-valley-lakers",["NBA G League","Acrisure Arena","Single Game Tickets","Official Game Schedule","coachella-valley-lakers-opener.webp","/photo-credits/#coachella-valley-lakers"]]]) {
   const html=await read(`place/${slug}/index.html`);
   for (const marker of markers)if(!html.includes(marker))throw new Error(`${slug} missing ${marker}`);
   if(!html.includes('/brand.css')||!html.includes('href="/sports/"'))throw new Error(`${slug} missing brand or Sports link`);
@@ -326,7 +327,7 @@ for (const [slug, credit] of [
   ["tommy-bahama-home", "Photo courtesy of Tommy Bahama Home"],
 ]) {
   const html = await read(`place/${slug}/index.html`);
-  if (!html.includes(credit)) throw new Error(`${slug} is missing its real-world photo credit.`);
+  if (!photoCreditsPage.includes(credit) || !html.includes(`/photo-credits/#${slug}`)) throw new Error(`${slug} is missing its centralized photo credit.`);
 }
 
 const spaBeautyPage = await read("spa-beauty/index.html");
@@ -346,7 +347,7 @@ for (const [slug, markers] of [
   if (html.includes("Darcey's Take")) throw new Error(`${slug} must not include an invented Darcey's Take.`);
 }
 const joshFullerPage = await read("place/josh-fuller-at-salon-jarick/index.html");
-if (!joshFullerPage.includes("Photo courtesy of Salon Jarick") || !joshFullerPage.includes(encodeURIComponent("/assets/spa-beauty/josh-fuller.jpg"))) {
+if (!photoCreditsPage.includes("Photo courtesy of Salon Jarick") || !joshFullerPage.includes(encodeURIComponent("/assets/spa-beauty/josh-fuller.jpg"))) {
   throw new Error("Josh Fuller must use the official Salon Jarick interior photo.");
 }
 
@@ -387,6 +388,19 @@ if (manifest.name !== "Darcey's Guide" || manifest.start_url !== "/" || manifest
 const serviceWorker = await read("sw.js");
 if (!serviceWorker.includes("event.request.mode === \"navigate\"")) throw new Error("Service worker navigation handling is missing.");
 
+for(const place of allPlaces.filter(p=>p.photoCredit)) {
+  if (!photoCreditsPage.includes(`id="${place.slug}"`)) throw new Error(`Missing central credit: ${place.slug}`);
+  if (place.photoCredit.url && !photoCreditsPage.includes(place.photoCredit.url.replaceAll("&","&amp;"))) throw new Error(`Missing credit source: ${place.slug}`);
+}
+for(const license of ["https://creativecommons.org/licenses/by/2.0/","https://creativecommons.org/licenses/by/3.0/","https://creativecommons.org/licenses/by-sa/3.0/","https://creativecommons.org/licenses/by-sa/4.0/","https://creativecommons.org/publicdomain/zero/1.0/"]) if(!photoCreditsPage.includes(license))throw new Error("Missing required license "+license);
+if(!photoCreditsPage.includes("Used with permission.") || !photoCreditsPage.includes("Infrogmation") || !photoCreditsPage.includes("Agua Caliente Casinos")) throw new Error("Required centralized credits missing.");
+for (const relative of [...categoryDefinitions.map(c=>c.slug+"/index.html"),...allPlaces.map(p=>"place/"+p.slug+"/index.html"),"events/index.html","saved/index.html","ask-darcey/index.html"]) {
+  const html=await read(relative);
+  if (!html.includes('class="footer-photo-credits"') || /class="photo-credit"|>Photography: |<p>Photo: <a/.test(html)) throw new Error("Photo credit must be footer-linked only: "+relative);
+}
+if(!homepageApp.includes('class="footer-photo-credits"'))throw new Error("Homepage footer credit missing");
+const creditScript=await read("photo-credits.js");
+if(/appendChild|world-market-credit|show-photo-credit/.test(creditScript))throw new Error("Photo overlay injection still active");
 const sitemap = await read("sitemap.xml");
 const sitemapUrls = sitemap.match(/<loc>/g)?.length || 0;
 if (sitemapUrls !== 3 + categoryDefinitions.length + allPlaces.length) throw new Error(`Sitemap contains ${sitemapUrls} URLs.`);
