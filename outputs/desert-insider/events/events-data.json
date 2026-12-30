@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 45,
+  "revision": 46,
   "lastChecked": "2026-12-30",
   "sync": {
     "enabled": true
@@ -3885,17 +3885,18 @@
     },
     {
       "id": "the-american-express-20270118",
-      "title": "The American Express",
+      "title": "The American Express PGA TOUR Golf Tournament",
       "city": "La Quinta",
-      "venue": "PGA WEST and La Quinta Country Club",
-      "category": "Wellness & outdoors",
+      "venue": "PGA WEST (Stadium and Nicklaus Tournament courses) and La Quinta Country Club",
+      "category": "Sports & recreation",
       "sourceName": "The American Express Golf Tournament",
-      "url": "https://www.theamexgolf.com/",
-      "startDate": "2027-01-18",
-      "checkedAt": "2026-11-09",
+      "url": "https://www.theamexgolf.com/tickets/",
+      "startDate": "2027-01-21",
+      "checkedAt": "2026-12-30",
       "endDate": "2027-01-24",
-      "scheduleNote": "Published tournament week is January 18–24. Check the organizer for daily admission and session times.",
-      "status": "scheduled"
+      "scheduleNote": "Tournament week is Jan. 18–24; public competition and grounds tickets are Jan. 21–24. Friday and Saturday tickets include the respective concert. Plan to stay on-site: no re-entry.",
+      "status": "scheduled",
+      "timeLabel": "Daily rounds; see official tee times"
     },
     {
       "id": "mccallum-cod-symphony-20261203",
@@ -5046,6 +5047,63 @@
       "startDate": "2027-04-16",
       "checkedAt": "2026-12-16",
       "timeLabel": "8 PM PT",
+      "status": "scheduled"
+    },
+    {
+      "id": "amex-zac-brown-band-concert-20270122",
+      "title": "The American Express Concert Series: Zac Brown Band",
+      "startDate": "2027-01-22",
+      "city": "La Quinta",
+      "venue": "PGA WEST Stadium Course driving range",
+      "category": "Music & entertainment",
+      "url": "https://www.theamexgolf.com/the-american-express-unveils-star-studded-early-commitments-for-2027-field-on-media-sponsor-day/",
+      "sourceName": "The American Express Golf Tournament",
+      "checkedAt": "2026-12-30",
+      "timeLabel": "After golf (around 5 p.m. PT; timing depends on play)",
+      "scheduleNote": "Friday tournament admission includes the concert; concert-only tickets are not sold. Concert area opens at 4 p.m. No re-entry; plan to stay on-site.",
+      "status": "scheduled"
+    },
+    {
+      "id": "amex-train-barenaked-ladies-concert-20270123",
+      "title": "The American Express Concert Series: Barenaked Ladies and Train",
+      "startDate": "2027-01-23",
+      "city": "La Quinta",
+      "venue": "PGA WEST Stadium Course driving range",
+      "category": "Music & entertainment",
+      "url": "https://www.theamexgolf.com/the-american-express-unveils-star-studded-early-commitments-for-2027-field-on-media-sponsor-day/",
+      "sourceName": "The American Express Golf Tournament",
+      "checkedAt": "2026-12-30",
+      "timeLabel": "After golf (around 5 p.m. PT; timing depends on play)",
+      "scheduleNote": "Barenaked Ladies perform before Train. Saturday tournament admission includes both acts; no separate concert ticket. Concert area opens at 4 p.m.; no re-entry.",
+      "status": "scheduled"
+    },
+    {
+      "id": "bnp-paribas-open-20270228",
+      "title": "BNP Paribas Open – Indian Wells",
+      "startDate": "2027-02-28",
+      "endDate": "2027-03-14",
+      "city": "Indian Wells",
+      "venue": "Indian Wells Tennis Garden",
+      "category": "Sports & recreation",
+      "url": "https://bnpparibasopen.com/schedule/competition",
+      "sourceName": "BNP Paribas Open",
+      "checkedAt": "2026-12-30",
+      "timeLabel": "Daily sessions; see official schedule",
+      "scheduleNote": "Qualifying Feb. 28–Mar. 2; main draw begins Mar. 3, with men's and women's singles championships Mar. 14. Tickets and session times vary by day; see official competition schedule and ticket links.",
+      "status": "scheduled"
+    },
+    {
+      "id": "bnp-paribas-open-family-day-20270227",
+      "title": "BNP Paribas Open Family Day",
+      "startDate": "2027-02-27",
+      "city": "Indian Wells",
+      "venue": "Indian Wells Tennis Garden",
+      "category": "Family & festivals",
+      "url": "https://bnpparibasopen.com/special-events/family-day",
+      "sourceName": "BNP Paribas Open",
+      "checkedAt": "2026-12-30",
+      "timeLabel": "12–3 p.m. PT",
+      "scheduleNote": "Free family kickoff with tennis clinics, games, activities and live entertainment. A separate 5K is scheduled for 10 a.m.; check the organizer for details.",
       "status": "scheduled"
     }
   ]
