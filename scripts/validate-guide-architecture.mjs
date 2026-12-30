@@ -230,6 +230,10 @@ for (const [slug, markers] of hikingPicks) {
   if (html.includes("Darcey's Take")) throw new Error(`${slug} must not include an invented Darcey's Take.`);
 }
 const thingsToDoPage = await read("things-to-do/index.html");
+if ((thingsToDoPage.match(/data-guide-place="Mary Pickford Theater"/g) || []).length !== 1 || !thingsToDoPage.includes('<option>Cathedral City</option>') || !thingsToDoPage.includes('data-experiences="Entertainment|Family" data-search="mary pickford theater')) {
+  throw new Error("Mary Pickford Theater must appear exactly once with the Entertainment, Family and Cathedral City filters.");
+}
+
 for (const marker of [
   "What are you in the mood for?", "Hiking &amp; Outdoors", "Arts &amp; Culture", "Desert Experiences", "Entertainment", "Markets &amp; Local Life", "Darcey&#39;s Favorites",
   "Darcey's Desert Picks", "VillageFest", "Indian Canyons", "The Living Desert", "Palm Springs Art Museum", "Coachella Valley Firebirds", "Sunnylands",
