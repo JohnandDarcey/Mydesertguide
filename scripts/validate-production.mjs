@@ -7,7 +7,7 @@ import {createMonthPDF} from '../outputs/desert-insider/events/events-pdf.mjs';
 const root='outputs/desert-insider/';
 const invariants=JSON.parse(await fs.readFile('scripts/production-invariants.json','utf8'));
 for(const [file,hash] of Object.entries(invariants.integrationHashes))assert.equal(createHash('sha256').update(await fs.readFile(file)).digest('hex'),hash,`Production integration changed: ${file}`);
-const pages=[...invariants.originalPages,root+'events/index.html',root+'place/the-show-at-agua-caliente/index.html'];
+const pages=[...invariants.originalPages,root+'events/index.html',root+'place/the-show-at-agua-caliente/index.html',root+'sports/index.html',root+'place/the-american-express/index.html',root+'place/bnp-paribas-open/index.html'];
 for(const file of pages){
  const html=await fs.readFile(file,'utf8');
  if(file.includes('/admin/'))continue;
@@ -23,6 +23,7 @@ for(const file of pages){
   const schema=JSON.parse(match[1]); assert(!/"(?:@id|url|item)":"\//.test(JSON.stringify(schema)),`Relative structured data: ${file}`);
  }
  if(file!==root+'index.html')assert(html.includes('href="/events/"'),`Events navigation missing: ${file}`);
+ assert(html.includes('href="/sports/"'),`Sports navigation missing: ${file}`);
 }
 const lead=await fs.readFile(root+'ask-darcey/index.html','utf8');
 assert(lead.includes('name="consent"')&&lead.includes('/ask-darcey.js'));

@@ -1,4 +1,4 @@
-const CACHE_NAME = "darceys-guide-v29-solcal-events";
+const CACHE_NAME = "darceys-guide-v29-solcal-events-sports";
 const APP_SHELL = [
   "/",
   "/events/",
@@ -7,6 +7,7 @@ const APP_SHELL = [
   "/food-drink/",
   "/golf/",
   "/things-to-do/",
+  "/sports/",
   "/shopping/",
   "/spa-beauty/",
   "/utilities/",

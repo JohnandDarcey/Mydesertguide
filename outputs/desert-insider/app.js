@@ -10,8 +10,9 @@ import {
   services,
   shopping,
   spaBeauty,
+  sports,
   thingsToDo,
-} from "./data.js?v=20261107-solcal-events";
+} from "./data.js?v=20261107-solcal-events-sports";
 
 const app = document.querySelector("#app");
 
@@ -107,6 +108,7 @@ function allSearchablePlaces() {
     ...services.map((item) => ({ ...item, type: "Utility" })),
     ...professionals.map((item) => ({ ...item, type: "Trusted Professional" })),
     ...thingsToDo.map((item) => ({ ...item, type: "Thing To Do" })),
+    ...sports.map((item) => ({ ...item, type: "Sports" })),
     ...shopping.map((item) => ({ ...item, type: "Shopping" })),
     ...spaBeauty.map((item) => ({ ...item, type: "Spa & Beauty" })),
   ];
@@ -117,6 +119,7 @@ function mapPlaces() {
     ...restaurants.map((item) => ({ ...item, type: "Restaurant" })),
     ...golfCourses.map((item) => ({ ...item, type: "Golf" })),
     ...thingsToDo.map((item) => ({ ...item, type: "Thing To Do" })),
+    ...sports.map((item) => ({ ...item, type: "Sports" })),
     ...shopping.map((item) => ({ ...item, type: "Shopping" })),
     ...spaBeauty.map((item) => ({ ...item, type: "Spa & Beauty" })),
   ].sort((a, b) => a.location.localeCompare(b.location) || a.name.localeCompare(b.name));
@@ -872,12 +875,12 @@ function render() {
         <header class="hero-live-header mdg-header" aria-label="My Desert Guide">
   <a class="mdg-brand" href="/" aria-label="My Desert Guide home"><span class="mdg-wordmark">My Desert <em>Guide</em></span><span class="mdg-heart" aria-hidden="true">♥</span></a>
   <nav class="mdg-primary" aria-label="Primary guide navigation">
-    <a href="/food-drink/" data-category-link data-category-name="Food &amp; Drink" data-category-slug="food-drink">Food &amp; Drink</a><a href="/golf/" data-category-link data-category-name="Golf" data-category-slug="golf">Golf</a><a href="/things-to-do/" data-category-link data-category-name="Things to Do" data-category-slug="things-to-do">Things to Do</a><a href="/events/" data-category-link data-category-name="Events" data-category-slug="events">Events</a><a href="/shopping/" data-category-link data-category-name="Shopping" data-category-slug="shopping">Shopping</a><a href="/spa-beauty/" data-category-link data-category-name="Spa &amp; Beauty" data-category-slug="spa-beauty">Spa &amp; Beauty</a><a href="/utilities/" data-category-link data-category-name="Utilities" data-category-slug="utilities">Utilities</a><a href="/trusted-professionals/" data-category-link data-category-name="Trusted Professionals" data-category-slug="trusted-professionals">Trusted Pros</a>
+    <a href="/food-drink/" data-category-link data-category-name="Food &amp; Drink" data-category-slug="food-drink">Food &amp; Drink</a><a href="/golf/" data-category-link data-category-name="Golf" data-category-slug="golf">Golf</a><a href="/things-to-do/" data-category-link data-category-name="Things to Do" data-category-slug="things-to-do">Things to Do</a><a href="/sports/" data-category-link data-category-name="Sports" data-category-slug="sports">Sports</a><a href="/events/" data-category-link data-category-name="Events" data-category-slug="events">Events</a><a href="/shopping/" data-category-link data-category-name="Shopping" data-category-slug="shopping">Shopping</a><a href="/spa-beauty/" data-category-link data-category-name="Spa &amp; Beauty" data-category-slug="spa-beauty">Spa &amp; Beauty</a><a href="/utilities/" data-category-link data-category-name="Utilities" data-category-slug="utilities">Utilities</a><a href="/trusted-professionals/" data-category-link data-category-name="Trusted Professionals" data-category-slug="trusted-professionals">Trusted Pros</a>
   </nav>
   <details class="mdg-menu">
     <summary aria-label="Guide menu">Menu</summary>
     <nav aria-label="Complete guide navigation">
-      <a href="/">Guide Home</a><a href="/food-drink/" data-category-link data-category-name="Food &amp; Drink" data-category-slug="food-drink">Food &amp; Drink</a><a href="/golf/" data-category-link data-category-name="Golf" data-category-slug="golf">Golf</a><a href="/things-to-do/" data-category-link data-category-name="Things to Do" data-category-slug="things-to-do">Things to Do</a><a href="/events/" data-category-link data-category-name="Events" data-category-slug="events">Events</a><a href="/shopping/" data-category-link data-category-name="Shopping" data-category-slug="shopping">Shopping</a><a href="/spa-beauty/" data-category-link data-category-name="Spa &amp; Beauty" data-category-slug="spa-beauty">Spa &amp; Beauty</a><a href="/utilities/" data-category-link data-category-name="Utilities" data-category-slug="utilities">Utilities</a><a href="/trusted-professionals/" data-category-link data-category-name="Trusted Professionals" data-category-slug="trusted-professionals">Trusted Pros</a><a href="/saved/">Saved Favorites</a><a href="/#about-darcey">About Darcey</a><a href="/ask-darcey/">Ask Darcey</a>
+      <a href="/">Guide Home</a><a href="/food-drink/" data-category-link data-category-name="Food &amp; Drink" data-category-slug="food-drink">Food &amp; Drink</a><a href="/golf/" data-category-link data-category-name="Golf" data-category-slug="golf">Golf</a><a href="/things-to-do/" data-category-link data-category-name="Things to Do" data-category-slug="things-to-do">Things to Do</a><a href="/sports/" data-category-link data-category-name="Sports" data-category-slug="sports">Sports</a><a href="/events/" data-category-link data-category-name="Events" data-category-slug="events">Events</a><a href="/shopping/" data-category-link data-category-name="Shopping" data-category-slug="shopping">Shopping</a><a href="/spa-beauty/" data-category-link data-category-name="Spa &amp; Beauty" data-category-slug="spa-beauty">Spa &amp; Beauty</a><a href="/utilities/" data-category-link data-category-name="Utilities" data-category-slug="utilities">Utilities</a><a href="/trusted-professionals/" data-category-link data-category-name="Trusted Professionals" data-category-slug="trusted-professionals">Trusted Pros</a><a href="/saved/">Saved Favorites</a><a href="/#about-darcey">About Darcey</a><a href="/ask-darcey/">Ask Darcey</a>
     </nav>
   </details>
 </header>
@@ -900,7 +903,7 @@ function render() {
           <nav class="hero-mobile-nav" aria-label="Mobile guide categories">
             <a href="/food-drink/" data-category-link data-category-name="Food &amp; Drink" data-category-slug="food-drink">Food &amp; Drink</a>
             <a href="/golf/" data-category-link data-category-name="Golf" data-category-slug="golf">Golf</a>
-            <a href="/things-to-do/" data-category-link data-category-name="Things to Do" data-category-slug="things-to-do">Things to Do</a>
+            <a href="/things-to-do/" data-category-link data-category-name="Things to Do" data-category-slug="things-to-do">Things to Do</a><a href="/sports/" data-category-link data-category-name="Sports" data-category-slug="sports">Sports</a>
             <a href="/events/" data-category-link data-category-name="Events" data-category-slug="events">Events</a>
             <a href="/shopping/" data-category-link data-category-name="Shopping" data-category-slug="shopping">Shopping</a>
             <a href="/spa-beauty/" data-category-link data-category-name="Spa &amp; Beauty" data-category-slug="spa-beauty">Spa &amp; Beauty</a>

@@ -5,6 +5,7 @@ import {
   services,
   shopping,
   spaBeauty,
+  sports,
   thingsToDo,
   utilityCities,
   utilityServiceAreas,
@@ -70,6 +71,16 @@ const definitions = [
     imageAlt: "The Palm Springs Aerial Tramway above the desert",
     schemaType: "TouristAttraction",
     collection: thingsToDo,
+  },
+  {
+    slug: "sports",
+    label: "Sports",
+    eyebrow: "Desert game days",
+    intro: "From championship golf and world-class tennis to hockey nights at Acrisure Arena, discover the Coachella Valley's biggest sporting traditions.",
+    image: "/assets/things-to-do/coachella-valley-firebirds.png",
+    imageAlt: "Coachella Valley Firebirds celebrating on the ice",
+    schemaType: "TouristAttraction",
+    collection: sports,
   },
   {
     slug: "shopping",
@@ -247,12 +258,18 @@ function normalizePlace(item, category) {
   };
 }
 
-export const categoryDefinitions = definitions.map(({ collection, ...category }) => ({
+const primaryCategoryDefinitions = definitions.map(({ collection, ...category }) => ({
   ...category,
   places: collection.map((item) => normalizePlace(item, category)),
 }));
 
-export const allPlaces = categoryDefinitions.flatMap((category) => category.places);
+export const allPlaces = primaryCategoryDefinitions.flatMap((category) => category.places);
+// Keep the Firebirds' existing place ID, favorites and Things to Do discovery.
+// Sports reuses that same recommendation rather than creating a duplicate.
+const firebirds = allPlaces.find(place => place.slug === "coachella-valley-firebirds");
+export const categoryDefinitions = primaryCategoryDefinitions.map(category =>
+  category.slug === "sports" && firebirds ? { ...category, places: [...category.places, firebirds] } : category
+);
 
 export const utilityProviders = categoryDefinitions.find((category) => category.slug === "utilities")?.places || [];
 

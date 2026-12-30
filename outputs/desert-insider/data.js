@@ -48,6 +48,13 @@ export const categories = [
     alt: "Palm Springs Aerial Tramway above the desert",
   },
   {
+    label: "Sports",
+    href: "/sports/",
+    image: "./assets/things-to-do/coachella-valley-firebirds.png",
+    imageSmall: "./assets/things-to-do/coachella-valley-firebirds.png",
+    alt: "Coachella Valley Firebirds celebrating on the ice",
+  },
+  {
     label: "Shopping",
     href: "/shopping/",
     image: "./assets/shopping/the-shag-store.jpg",
@@ -1418,6 +1425,123 @@ export const professionals = [
   },
 ];
 
+export const sports = [
+  {
+    "name": "The American Express PGA TOUR Tournament",
+    "slug": "the-american-express",
+    "location": "La Quinta",
+    "category": "Professional Golf",
+    "tags": [
+      "PGA TOUR",
+      "Live Music",
+      "Annual Event"
+    ],
+    "featuredLabel": "Golf & Concerts",
+    "bestFor": "PGA TOUR golf, desert views and a weekend of live music",
+    "description": "One of the valley’s signature winter sporting traditions, with PGA TOUR professionals and amateurs playing at PGA WEST and La Quinta Country Club, plus two nights of live entertainment.",
+    "cardDescription": "World-class golf Jan. 21–24, 2027, with Zac Brown Band Friday and Barenaked Ladies and Train Saturday.",
+    "website": "https://www.theamexgolf.com/tickets/",
+    "websiteLabel": "Official Tickets",
+    "maps": "https://www.google.com/maps/search/?api=1&query=PGA+WEST+Stadium+Course+La+Quinta+CA",
+    "directionsLabel": "PGA WEST Directions",
+    "quickInfo": [
+      [
+        "2027 competition",
+        "January 21–24, 2027 (tournament week Jan. 18–24)"
+      ],
+      [
+        "Three courses",
+        "PGA WEST Pete Dye Stadium Course, Nicklaus Tournament Course and La Quinta Country Club"
+      ],
+      [
+        "Friday, Jan. 22",
+        "Zac Brown Band after the second round"
+      ],
+      [
+        "Saturday, Jan. 23",
+        "Barenaked Ladies followed by Train, after the third round"
+      ],
+      [
+        "Concert admission",
+        "Included with the corresponding day’s tournament ticket; no concert-only tickets."
+      ],
+      [
+        "Concert timing",
+        "Area opens at 4 p.m.; music after golf, approximately 5 p.m. (subject to play)."
+      ],
+      [
+        "Planning your day",
+        "No re-entry. Check the official ticket and spectator information for current ticket availability, parking and tee times."
+      ]
+    ],
+    "goodToKnow": "If you want to catch a concert, make a day of it. Friday and Saturday grounds tickets include the respective show, and re-entry is not permitted.",
+    "image": "./assets/sports/la-quinta-country-club.webp",
+    "imageAlt": "Historic photograph of the fairway and mountains at La Quinta Country Club (2010), a tournament host course",
+    "photoCredit": {
+      "label": "La Quinta Country Club (2010) — Supermac1961, CC BY 2.0; resized",
+      "url": "https://commons.wikimedia.org/wiki/File:La_Quinta_Country_Club.jpg"
+    },
+    "isNew": true
+  },
+  {
+    "name": "BNP Paribas Open",
+    "slug": "bnp-paribas-open",
+    "location": "Indian Wells",
+    "category": "Professional Tennis",
+    "tags": [
+      "ATP",
+      "WTA",
+      "Annual Event"
+    ],
+    "featuredLabel": "Tennis Paradise",
+    "bestFor": "International tennis, day or evening sessions and a desert outing",
+    "description": "The Indian Wells Tennis Garden welcomes top men’s and women’s professional players each spring. The tournament brings two weeks of tennis, practice courts, dining and entertainment to the valley.",
+    "cardDescription": "Feb. 28–Mar. 14, 2027 at Indian Wells Tennis Garden; qualifying, main draw and championship weekend.",
+    "website": "https://bnpparibasopen.com/tickets",
+    "websiteLabel": "Official Tickets",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Indian+Wells+Tennis+Garden+Indian+Wells+CA",
+    "directionsLabel": "Directions",
+    "quickInfo": [
+      [
+        "2027 tournament",
+        "February 28–March 14, 2027"
+      ],
+      [
+        "Qualifying",
+        "February 28–March 2"
+      ],
+      [
+        "Main draw",
+        "March 3–14"
+      ],
+      [
+        "Singles finals",
+        "Sunday, March 14"
+      ],
+      [
+        "Free Family Day",
+        "Saturday, February 27, noon–3 p.m.; tennis clinics, games and activities at the Tennis Garden."
+      ],
+      [
+        "Tickets",
+        "Single-session and package options via the official tournament; check availability and dates."
+      ],
+      [
+        "Daily schedule",
+        "Qualifying play begins 10 a.m.; main draw day sessions typically 11 a.m., evening sessions as scheduled. Times subject to change."
+      ]
+    ],
+    "goodToKnow": "Early rounds are a great opportunity to see lots of matches and visit the practice courts; check the official schedule and ticket access before choosing a session.",
+    "image": "./assets/sports/indian-wells-tennis-garden.webp",
+    "imageAlt": "Historic photograph of Stadium 1 at Indian Wells Tennis Garden during the 2008 Pacific Life Open",
+    "photoCredit": {
+      "label": "Stadium 1 (2008) — IvanAndreevich, CC BY 3.0; resized",
+      "url": "https://commons.wikimedia.org/wiki/File:Indian_Wells_Tennis_Garden,_Stadium_1.jpg"
+    },
+    "isNew": true
+  }
+];
+
 export const thingsToDo = [
   // BEGIN THE SHOW VENUE
   {
@@ -1724,7 +1848,8 @@ export const thingsToDo = [
     rating: 5,
     bestFor: "A high-energy night out with family or friends",
     detail: "Professional hockey at Acrisure Arena with a fun local fan atmosphere.",
-    website: "https://cvfirebirds.com/",
+    website: "https://cvfirebirds.com/schedule/2026-27-schedule/",
+    websiteLabel: "Schedule & Tickets",
     maps: "https://maps.google.com/?q=Coachella+Valley+Firebirds+Acrisure+Arena",
     description:
       "A fun, lively way to spend an evening in the desert, with great crowd energy and a true local-team feel.",

@@ -6,8 +6,8 @@ import { allPlaces, categoryDefinitions, guideRecommendations, masterPlaces } fr
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../outputs/desert-insider");
 const read = (relative) => fs.readFile(path.join(root, relative), "utf8");
 
-if (categoryDefinitions.length !== 7) throw new Error(`Expected 7 primary categories, found ${categoryDefinitions.length}.`);
-if (allPlaces.length !== 86) throw new Error(`Expected 86 source recommendations and utility resources, found ${allPlaces.length}.`);
+if (categoryDefinitions.length !== 8) throw new Error(`Expected 8 primary categories, found ${categoryDefinitions.length}.`);
+if (allPlaces.length !== 88) throw new Error(`Expected 88 source recommendations and utility resources, found ${allPlaces.length}.`);
 
 const slugs = new Set(allPlaces.map((place) => place.slug));
 const ids = new Set(allPlaces.map((place) => place.placeId));
@@ -229,6 +229,20 @@ for (const [slug, markers] of hikingPicks) {
   }
   if (html.includes("Darcey's Take")) throw new Error(`${slug} must not include an invented Darcey's Take.`);
 }
+const sportsCategory = categoryDefinitions.find(category => category.slug === "sports");
+const sportsPage = await read("sports/index.html");
+for (const slug of ["the-american-express","bnp-paribas-open","coachella-valley-firebirds"]) {
+  if (!sportsCategory.places.find(place => place.slug === slug) || !sportsPage.includes(`href="/place/${slug}/"`)) throw new Error(`Sports category missing ${slug}`);
+  if (allPlaces.filter(place => place.slug === slug).length !== 1) throw new Error(`Duplicate sports place ${slug}`);
+}
+for (const marker of ["Zac Brown Band","Barenaked Ladies and Train","Events Calendar","/sports/","CC BY 2.0","CC BY 3.0"]) {
+  if(!sportsPage.includes(marker))throw new Error(`Sports page missing ${marker}`);
+}
+for (const [slug, markers] of [["the-american-express",["January 21–24, 2027","Zac Brown Band","Barenaked Ladies followed by Train","Official Tickets","Spectator &amp; Concert FAQ"]],["bnp-paribas-open",["February 28–March 14, 2027","Free Family Day","Daily Match Schedule","Official Tickets"]]]) {
+  const html=await read(`place/${slug}/index.html`);
+  for (const marker of markers)if(!html.includes(marker))throw new Error(`${slug} missing ${marker}`);
+  if(!html.includes('/brand.css')||!html.includes('href="/sports/"'))throw new Error(`${slug} missing brand or Sports link`);
+}
 const thingsToDoPage = await read("things-to-do/index.html");
 if ((thingsToDoPage.match(/data-guide-place="Mary Pickford Theater"/g) || []).length !== 1 || !thingsToDoPage.includes('<option>Cathedral City</option>') || !thingsToDoPage.includes('data-experiences="Entertainment|Family" data-search="mary pickford theater')) {
   throw new Error("Mary Pickford Theater must appear exactly once with the Entertainment, Family and Cathedral City filters.");
@@ -380,4 +394,4 @@ if (!robots.includes("Sitemap: https://mydesertguide.com/sitemap.xml") || !robot
   throw new Error("robots.txt does not expose the sitemap or protect admin routes.");
 }
 
-console.log(`Validated 7 categories, ${allPlaces.length} recommendation pages, utilities concierge, favorites, PWA navigation, robots.txt and ${sitemapUrls} sitemap URLs.`);
+console.log(`Validated 8 categories, ${allPlaces.length} recommendation pages, utilities concierge, favorites, PWA navigation, robots.txt and ${sitemapUrls} sitemap URLs.`);
