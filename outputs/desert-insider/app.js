@@ -12,7 +12,7 @@ import {
   spaBeauty,
   sports,
   thingsToDo,
-} from "./data.js?v=20261107-solcal-events-sports";
+} from "./data.js?v=20261230-sports-mood";
 
 const app = document.querySelector("#app");
 

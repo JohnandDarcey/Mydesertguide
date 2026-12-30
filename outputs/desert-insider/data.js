@@ -1539,6 +1539,36 @@ export const sports = [
       "url": "https://commons.wikimedia.org/wiki/File:Indian_Wells_Tennis_Garden,_Stadium_1.jpg"
     },
     "isNew": true
+  },
+  {
+    "name": "Coachella Valley Lakers",
+    "slug": "coachella-valley-lakers",
+    "location": "Palm Desert",
+    "category": "Professional Basketball",
+    "tags": ["NBA G League", "Basketball", "Family"],
+    "featuredLabel": "Desert Basketball",
+    "bestFor": "Live professional basketball, a family outing or a night out with friends",
+    "description": "The Los Angeles Lakers’ NBA G League affiliate is now at home in the desert. The Coachella Valley Lakers began their inaugural local season in 2026–27 at Acrisure Arena in Palm Desert.",
+    "cardDescription": "Catch the Los Angeles Lakers’ G League affiliate at Acrisure Arena during its inaugural 2026–27 season in the valley.",
+    "website": "https://coachellavalley.gleague.nba.com/single-game-tickets",
+    "websiteLabel": "Single Game Tickets",
+    "maps": "https://www.google.com/maps/search/?api=1&query=Acrisure+Arena+Palm+Desert+CA",
+    "directionsLabel": "Directions",
+    "quickInfo": [
+      ["Team", "NBA G League affiliate of the Los Angeles Lakers"],
+      ["Home arena", "Acrisure Arena, Palm Desert"],
+      ["2026–27 season", "First season in the Coachella Valley"],
+      ["Tickets & schedule", "Check the official home-game schedule and ticket availability before heading out."],
+      ["Ticket information", "760-835-8778"]
+    ],
+    "goodToKnow": "Make an evening of it: check your mobile tickets and parking before leaving, and arrive with time to find your seats. Children age 3 and over need a ticket.",
+    "image": "./assets/sports/acrisure-arena-main-entrance.webp",
+    "imageAlt": "Main entrance of Acrisure Arena, the home venue of the Coachella Valley Lakers, photographed in November 2026",
+    "photoCredit": {
+      "label": "Acrisure Arena main entrance (2026) — Spatms, CC BY-SA 4.0; resized",
+      "url": "https://commons.wikimedia.org/wiki/File:Acrisure_Arena_-_Main_Entrance.jpg"
+    },
+    "isNew": true
   }
 ];
 

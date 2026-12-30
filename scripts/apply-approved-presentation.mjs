@@ -49,7 +49,7 @@ for(const {file,relative,generated} of entries) {
     body=body.replace(/<header class="site-header"[\s\S]*?<\/header>/,sharedHeader).replace(/<footer class="site-footer"[\s\S]*?<\/footer>/,sharedFooter);
   }
   body=body.replace(/<nav\b[^>]*aria-label="(?:Primary guide navigation|Complete guide navigation|Guide categories)"[^>]*>[\s\S]*?<\/nav>/g,nav=>nav.includes('href="/sports/"')?nav:nav.replace(thingsNav,thingsNav+sportsNav));
-  if(relative==='index.html')body=body.replace('app.js?v=20261108-next-days','app.js?v=20261108-next-days-sports');
+  if(relative==='index.html')body=body.replace('app.js?v=20261108-next-days','app.js?v=20261108-next-days-sports-mood');
   for(const tag of original.matchAll(/<script\b[^>]*src="([^"]+)"[^>]*><\/script>/g)) {
     const src=tag[1].split('?')[0];
     if(/analytics|site-features|newsletter-signup|ask-darcey\.js|directory\.js/.test(src)&&!body.includes(src))body=body.replace('</body>',tag[0]+'\n</body>');
@@ -58,6 +58,7 @@ for(const {file,relative,generated} of entries) {
   head=head.replace(/<link[^>]*href="[^\"]*(?:brand\.css|guide-header\.css|home-events\.css)[^\"]*"[^>]*>/g,'').replace(/<script[^>]*src="[^\"]*(?:guide-header\.js|photo-credits\.js)[^\"]*"[^>]*><\/script>/g,'');
   head=head.replace(/<link[^>]*href="https:\/\/fonts\.googleapis\.com\/css2[^\"]*"[^>]*>/g,'');
   head=head.replace(/(styles\.css|directory\.css)\?v=[^"']+/g,'$1?v=20261107-solcal-events');
+  if(relative==='things-to-do/index.html'||relative==='sports/index.html')head=head.replace('directory.css?v=20261107-solcal-events','directory.css?v=20261230-sports-mood');
   head=head.replace(/(<meta name="theme-color" content=")[^"]+/g,'$1#0b6e76');
   head=head.replace(/(?:[ \t]*\n){2,}/g,'\n').trimEnd();
   head+=`<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&amp;display=swap">${shared}`;

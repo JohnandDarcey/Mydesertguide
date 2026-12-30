@@ -473,3 +473,16 @@ h6,
 .interest-pills input:focus-visible + span {
   outline-color: var(--ink);
 }
+
+/* Things to Do mood cards and the four sporting recommendations. */
+@media (min-width: 1051px) {
+  body[data-page-kind="category"][data-category-slug="things-to-do"] .experience-tile-grid { grid-template-columns: repeat(12,minmax(0,1fr)); }
+  body[data-page-kind="category"][data-category-slug="things-to-do"] .experience-tile-grid .experience-tile { grid-column: span 3; aspect-ratio: auto; min-height: 190px; }
+  body[data-page-kind="category"][data-category-slug="things-to-do"] .experience-tile-grid .experience-tile:nth-child(n+5) { grid-column: span 4; }
+}
+@media (max-width: 1050px) {
+  body[data-page-kind="category"][data-category-slug="things-to-do"] .experience-tile-grid .experience-tile:last-child { grid-column: 1 / -1; aspect-ratio: 3/1; min-height: 135px; }
+}
+@media (min-width: 641px) {
+  body[data-page-kind="category"][data-category-slug="sports"] [data-category-grid] .recommendation-grid { grid-template-columns: repeat(2,minmax(0,1fr)); }
+}

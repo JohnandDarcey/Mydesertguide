@@ -76,7 +76,7 @@ const definitions = [
     slug: "sports",
     label: "Sports",
     eyebrow: "Desert game days",
-    intro: "From championship golf and world-class tennis to hockey nights at Acrisure Arena, discover the Coachella Valley's biggest sporting traditions.",
+    intro: "From championship golf and world-class tennis to hockey and basketball at Acrisure Arena, discover the Coachella Valley's biggest sporting traditions.",
     image: "/assets/things-to-do/coachella-valley-firebirds.png",
     imageAlt: "Coachella Valley Firebirds celebrating on the ice",
     schemaType: "TouristAttraction",
@@ -172,7 +172,8 @@ function experienceTypes(item, category) {
       )
     ) experiences.push("Arts & Culture");
     if (["Indian Canyons", "Tahquitz Canyon", "The Living Desert", "Desert View Loop / Palm Springs Aerial Tramway", "Sunnylands"].includes(item.name)) experiences.push("Desert Experiences");
-    if (searchable.includes("sports & entertainment") || searchable.includes("cinema & entertainment") || searchable.includes("holiday event") || searchable.includes("street fair") || searchable.includes("live music")) experiences.push("Entertainment");
+    if (item.name === "Coachella Valley Firebirds") experiences.push("Sports");
+    if (item.name !== "Coachella Valley Firebirds" && (searchable.includes("cinema & entertainment") || searchable.includes("holiday event") || searchable.includes("street fair") || searchable.includes("live music"))) experiences.push("Entertainment");
     if (item.name === "VillageFest") experiences.push("Markets & Local Life");
     if (["The Living Desert", "Palm Springs Air Museum", "Coachella Valley Firebirds", "Palm Springs Festival of Lights Parade", "VillageFest", "Mary Pickford Theater"].includes(item.name)) experiences.push("Family");
   }

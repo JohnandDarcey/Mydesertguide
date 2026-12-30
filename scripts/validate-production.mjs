@@ -7,7 +7,7 @@ import {createMonthPDF} from '../outputs/desert-insider/events/events-pdf.mjs';
 const root='outputs/desert-insider/';
 const invariants=JSON.parse(await fs.readFile('scripts/production-invariants.json','utf8'));
 for(const [file,hash] of Object.entries(invariants.integrationHashes))assert.equal(createHash('sha256').update(await fs.readFile(file)).digest('hex'),hash,`Production integration changed: ${file}`);
-const pages=[...invariants.originalPages,root+'events/index.html',root+'place/the-show-at-agua-caliente/index.html',root+'sports/index.html',root+'place/the-american-express/index.html',root+'place/bnp-paribas-open/index.html'];
+const pages=[...invariants.originalPages,root+'events/index.html',root+'place/the-show-at-agua-caliente/index.html',root+'sports/index.html',root+'place/the-american-express/index.html',root+'place/bnp-paribas-open/index.html',root+'place/coachella-valley-lakers/index.html'];
 for(const file of pages){
  const html=await fs.readFile(file,'utf8');
  if(file.includes('/admin/'))continue;

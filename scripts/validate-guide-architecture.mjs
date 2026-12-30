@@ -7,7 +7,7 @@ const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "../outp
 const read = (relative) => fs.readFile(path.join(root, relative), "utf8");
 
 if (categoryDefinitions.length !== 8) throw new Error(`Expected 8 primary categories, found ${categoryDefinitions.length}.`);
-if (allPlaces.length !== 88) throw new Error(`Expected 88 source recommendations and utility resources, found ${allPlaces.length}.`);
+if (allPlaces.length !== 89) throw new Error(`Expected 89 source recommendations and utility resources, found ${allPlaces.length}.`);
 
 const slugs = new Set(allPlaces.map((place) => place.slug));
 const ids = new Set(allPlaces.map((place) => place.placeId));
@@ -114,10 +114,10 @@ if (!homepageData.includes("SolCal Properties") || !homepageData.includes("CA DR
 if (!homepageData.includes("Curated by") || !homepageData.includes("Palm Springs & Coachella Valley Realtor®")) {
   throw new Error("Homepage Realtor identifier profile data is missing.");
 }
-if (!homepage.includes("app.js?v=20261108-next-days") || !homepageApp.includes("data.js?v=20261107-solcal-events")) {
+if (!homepage.includes("app.js?v=20261108-next-days") || !homepageApp.includes("data.js?v=20261230-sports-mood")) {
   throw new Error("Homepage lead-engine or Spa & Beauty cache-busting versions are missing.");
 }
-if (!homepage.includes("styles.css?v=20261107-solcal-events") || !homepageServiceWorker.includes("darceys-guide-v29-solcal-events")) {
+if (!homepage.includes("styles.css?v=20261107-solcal-events") || !homepageServiceWorker.includes("darceys-guide-v30-sports-mood")) {
   throw new Error("Homepage real-estate layout cache-busting versions are missing.");
 }
 if (!homepageStyles.includes(".darcey-cta-photo") || !homepageStyles.includes("position: absolute")) {
@@ -231,19 +231,21 @@ for (const [slug, markers] of hikingPicks) {
 }
 const sportsCategory = categoryDefinitions.find(category => category.slug === "sports");
 const sportsPage = await read("sports/index.html");
-for (const slug of ["the-american-express","bnp-paribas-open","coachella-valley-firebirds"]) {
+for (const slug of ["the-american-express","bnp-paribas-open","coachella-valley-firebirds","coachella-valley-lakers"]) {
   if (!sportsCategory.places.find(place => place.slug === slug) || !sportsPage.includes(`href="/place/${slug}/"`)) throw new Error(`Sports category missing ${slug}`);
   if (allPlaces.filter(place => place.slug === slug).length !== 1) throw new Error(`Duplicate sports place ${slug}`);
 }
 for (const marker of ["Zac Brown Band","Barenaked Ladies and Train","Events Calendar","/sports/","CC BY 2.0","CC BY 3.0"]) {
   if(!sportsPage.includes(marker))throw new Error(`Sports page missing ${marker}`);
 }
-for (const [slug, markers] of [["the-american-express",["January 21–24, 2027","Zac Brown Band","Barenaked Ladies followed by Train","Official Tickets","Spectator &amp; Concert FAQ"]],["bnp-paribas-open",["February 28–March 14, 2027","Free Family Day","Daily Match Schedule","Official Tickets"]]]) {
+for (const [slug, markers] of [["the-american-express",["January 21–24, 2027","Zac Brown Band","Barenaked Ladies followed by Train","Official Tickets","Spectator &amp; Concert FAQ"]],["bnp-paribas-open",["February 28–March 14, 2027","Free Family Day","Daily Match Schedule","Official Tickets"]],["coachella-valley-lakers",["NBA G League","Acrisure Arena","Single Game Tickets","Official Game Schedule","CC BY-SA 4.0"]]]) {
   const html=await read(`place/${slug}/index.html`);
   for (const marker of markers)if(!html.includes(marker))throw new Error(`${slug} missing ${marker}`);
   if(!html.includes('/brand.css')||!html.includes('href="/sports/"'))throw new Error(`${slug} missing brand or Sports link`);
 }
 const thingsToDoPage = await read("things-to-do/index.html");
+const mood = thingsToDoPage.match(/<section class="experience-discovery"[\s\S]*?<\/section>/)?.[0] || "";
+if (!mood.includes('href="/sports/"') || !mood.includes('Things to Do - Sports') || !mood.includes('Things to Do - Entertainment"><img src="/assets/things-to-do/mary-pickford-theater.webp"') || (mood.match(/class="experience-tile"/g) || []).length !== 7) throw new Error("Sports must be a distinct mood tile with a distinct Entertainment image.");
 if ((thingsToDoPage.match(/data-guide-place="Mary Pickford Theater"/g) || []).length !== 1 || !thingsToDoPage.includes('<option>Cathedral City</option>') || !thingsToDoPage.includes('data-experiences="Entertainment|Family" data-search="mary pickford theater')) {
   throw new Error("Mary Pickford Theater must appear exactly once with the Entertainment, Family and Cathedral City filters.");
 }
