@@ -117,7 +117,7 @@ if (!homepageData.includes("Curated by") || !homepageData.includes("Palm Springs
 if (!homepage.includes("app.js?v=20261108-next-days") || !homepageApp.includes("data.js?v=20261230-sports-mood")) {
   throw new Error("Homepage lead-engine or Spa & Beauty cache-busting versions are missing.");
 }
-if (!homepage.includes("styles.css?v=20261107-solcal-events") || !homepageServiceWorker.includes("darceys-guide-v30-sports-mood")) {
+if (!homepage.includes("styles.css?v=20261107-solcal-events") || !homepageServiceWorker.includes("darceys-guide-v31-lakers-photo")) {
   throw new Error("Homepage real-estate layout cache-busting versions are missing.");
 }
 if (!homepageStyles.includes(".darcey-cta-photo") || !homepageStyles.includes("position: absolute")) {
@@ -238,7 +238,7 @@ for (const slug of ["the-american-express","bnp-paribas-open","coachella-valley-
 for (const marker of ["Zac Brown Band","Barenaked Ladies and Train","Events Calendar","/sports/","CC BY 2.0","CC BY 3.0"]) {
   if(!sportsPage.includes(marker))throw new Error(`Sports page missing ${marker}`);
 }
-for (const [slug, markers] of [["the-american-express",["January 21–24, 2027","Zac Brown Band","Barenaked Ladies followed by Train","Official Tickets","Spectator &amp; Concert FAQ"]],["bnp-paribas-open",["February 28–March 14, 2027","Free Family Day","Daily Match Schedule","Official Tickets"]],["coachella-valley-lakers",["NBA G League","Acrisure Arena","Single Game Tickets","Official Game Schedule","CC BY-SA 4.0"]]]) {
+for (const [slug, markers] of [["the-american-express",["January 21–24, 2027","Zac Brown Band","Barenaked Ladies followed by Train","Official Tickets","Spectator &amp; Concert FAQ"]],["bnp-paribas-open",["February 28–March 14, 2027","Free Family Day","Daily Match Schedule","Official Tickets"]],["coachella-valley-lakers",["NBA G League","Acrisure Arena","Single Game Tickets","Official Game Schedule","coachella-valley-lakers-opener.webp","Used with permission."]]]) {
   const html=await read(`place/${slug}/index.html`);
   for (const marker of markers)if(!html.includes(marker))throw new Error(`${slug} missing ${marker}`);
   if(!html.includes('/brand.css')||!html.includes('href="/sports/"'))throw new Error(`${slug} missing brand or Sports link`);

@@ -49,7 +49,7 @@ for(const {file,relative,generated} of entries) {
     body=body.replace(/<header class="site-header"[\s\S]*?<\/header>/,sharedHeader).replace(/<footer class="site-footer"[\s\S]*?<\/footer>/,sharedFooter);
   }
   body=body.replace(/<nav\b[^>]*aria-label="(?:Primary guide navigation|Complete guide navigation|Guide categories)"[^>]*>[\s\S]*?<\/nav>/g,nav=>nav.includes('href="/sports/"')?nav:nav.replace(thingsNav,thingsNav+sportsNav));
-  if(relative==='index.html')body=body.replace('app.js?v=20261108-next-days','app.js?v=20261108-next-days-sports-mood');
+  if(relative==='index.html')body=body.replace('app.js?v=20261108-next-days','app.js?v=20261108-next-days-sports-mood-lakers-photo');
   for(const tag of original.matchAll(/<script\b[^>]*src="([^"]+)"[^>]*><\/script>/g)) {
     const src=tag[1].split('?')[0];
     if(/analytics|site-features|newsletter-signup|ask-darcey\.js|directory\.js/.test(src)&&!body.includes(src))body=body.replace('</body>',tag[0]+'\n</body>');

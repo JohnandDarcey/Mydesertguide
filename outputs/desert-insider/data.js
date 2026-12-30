@@ -1562,11 +1562,11 @@ export const sports = [
       ["Ticket information", "760-835-8778"]
     ],
     "goodToKnow": "Make an evening of it: check your mobile tickets and parking before leaving, and arrive with time to find your seats. Children age 3 and over need a ticket.",
-    "image": "./assets/sports/acrisure-arena-main-entrance.webp",
-    "imageAlt": "Main entrance of Acrisure Arena, the home venue of the Coachella Valley Lakers, photographed in November 2026",
+    "image": "./assets/sports/coachella-valley-lakers-opener.webp",
+    "imageAlt": "Coachella Valley Lakers players in purple and gold during the November 6, 2026 inaugural home game at Acrisure Arena",
     "photoCredit": {
-      "label": "Acrisure Arena main entrance (2026) — Spatms, CC BY-SA 4.0; resized",
-      "url": "https://commons.wikimedia.org/wiki/File:Acrisure_Arena_-_Main_Entrance.jpg"
+      "label": "Photo courtesy of Coachella Valley Lakers — Nov. 6, 2026 home opener",
+      "url": "https://coachellavalley.gleague.nba.com/news/coachella-valley-lakers-finalize-training-camp-roster-and-schedule"
     },
     "isNew": true
   }

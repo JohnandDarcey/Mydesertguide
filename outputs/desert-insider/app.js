@@ -12,7 +12,7 @@ import {
   spaBeauty,
   sports,
   thingsToDo,
-} from "./data.js?v=20261230-sports-mood";
+} from "./data.js?v=20261230-sports-mood-lakers-photo";
 
 const app = document.querySelector("#app");
 
