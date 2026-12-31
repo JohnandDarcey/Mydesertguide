@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 46,
-  "lastChecked": "2026-12-30",
+  "revision": 47,
+  "lastChecked": "2026-12-31",
   "sync": {
     "enabled": true
   },
@@ -4129,7 +4129,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/neil-berg-the-70s-long-live-rock-roll/",
       "startDate": "2027-01-07",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "timeLabel": "3 PM and 7 PM PT",
       "status": "scheduled"
     },
@@ -4142,7 +4142,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/neil-berg-the-70s-long-live-rock-roll/",
       "startDate": "2027-01-08",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "timeLabel": "3 PM and 8 PM PT",
       "status": "scheduled"
     },
@@ -4195,7 +4195,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jean-yves-thibaudet/",
       "startDate": "2027-01-13",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4312,7 +4312,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jim-carusos-cast-party-jan29-27/",
       "startDate": "2027-01-29",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "timeLabel": "7 PM PT",
       "status": "scheduled",
       "scheduleNote": "Lobby reception begins at 6 PM PT."
@@ -4508,7 +4508,7 @@
       "url": "https://www.mccallumtheatre.org/productions/rita-rudner-3/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-01-21",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
