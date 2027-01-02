@@ -2,8 +2,8 @@
   "schemaVersion": 1,
   "timezone": "America/Los_Angeles",
   "mode": "public-readonly",
-  "revision": 47,
-  "lastChecked": "2026-12-31",
+  "revision": 48,
+  "lastChecked": "2027-01-02",
   "sync": {
     "enabled": true
   },
@@ -4129,7 +4129,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/neil-berg-the-70s-long-live-rock-roll/",
       "startDate": "2027-01-07",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "timeLabel": "3 PM and 7 PM PT",
       "status": "scheduled"
     },
@@ -4142,7 +4142,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/neil-berg-the-70s-long-live-rock-roll/",
       "startDate": "2027-01-08",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "timeLabel": "3 PM and 8 PM PT",
       "status": "scheduled"
     },
@@ -4155,7 +4155,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/bang-on-a-can-all-stars/",
       "startDate": "2027-01-09",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4168,7 +4168,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jeffrey-siegel-chopin-in-paris/",
       "startDate": "2027-01-10",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "3 PM PT",
       "status": "scheduled"
     },
@@ -4181,7 +4181,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/cabaret-seth-rudentsky-beth-leavel/",
       "startDate": "2027-01-12",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled",
       "scheduleNote": "Lobby reception begins at 6 PM PT."
@@ -4195,7 +4195,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jean-yves-thibaudet/",
       "startDate": "2027-01-13",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4208,7 +4208,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jake-shimabukuro-2/",
       "startDate": "2027-01-15",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4221,7 +4221,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/laura-benanti/",
       "startDate": "2027-01-16",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4234,7 +4234,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/nat-geo-wild-wolves/",
       "startDate": "2027-01-17",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "3 PM PT",
       "status": "scheduled"
     },
@@ -4247,7 +4247,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jesse-cook-2/",
       "startDate": "2027-01-19",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4260,7 +4260,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-piano-guys/",
       "startDate": "2027-01-22",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4273,7 +4273,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-piano-guys/",
       "startDate": "2027-01-23",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4286,7 +4286,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/indigo-girls/",
       "startDate": "2027-01-24",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4299,7 +4299,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/ballet-hispanico-2/",
       "startDate": "2027-01-27",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4312,7 +4312,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jim-carusos-cast-party-jan29-27/",
       "startDate": "2027-01-29",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled",
       "scheduleNote": "Lobby reception begins at 6 PM PT."
@@ -4326,7 +4326,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/dutch-tenor/",
       "startDate": "2027-01-30",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2027-01-02",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4439,7 +4439,7 @@
       "url": "https://www.psphil.org/event/national-symphony-orchestra-of-ukraine",
       "sourceName": "Palm Springs Friends of the Philharmonic",
       "startDate": "2027-01-25",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7:30 PM PT",
       "scheduleNote": "Preconcert talk at 6:30 PM PT. The presenter lists subscription-only access; subscription series sold out.",
       "status": "scheduled"
@@ -4453,7 +4453,7 @@
       "url": "https://www.psphil.org/event/san-diego-symphony-orchestra-2027",
       "sourceName": "Palm Springs Friends of the Philharmonic",
       "startDate": "2027-01-31",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2027-01-02",
       "timeLabel": "5 PM PT",
       "scheduleNote": "Preconcert talk at 4 PM PT. The presenter lists subscription-only access; subscription series sold out.",
       "status": "scheduled"
@@ -4480,9 +4480,9 @@
       "url": "https://www.mccallumtheatre.org/productions/minnesota-orchestra/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-05",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7:30 PM PT",
-      "scheduleNote": "The presenter currently lists subscription access only.",
+      "scheduleNote": "Preconcert talk at 6:30 PM PT. Venue lists subscription access only; check presenter for ticket availability.",
       "status": "scheduled"
     },
     {
@@ -4494,9 +4494,9 @@
       "url": "https://www.mccallumtheatre.org/productions/minnesota-orchestra/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-06",
-      "checkedAt": "2026-12-05",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7:30 PM PT",
-      "scheduleNote": "The presenter currently lists subscription access only.",
+      "scheduleNote": "Preconcert talk at 6:30 PM PT. Venue lists subscription access only; check presenter for ticket availability.",
       "status": "scheduled"
     },
     {
@@ -4508,7 +4508,7 @@
       "url": "https://www.mccallumtheatre.org/productions/rita-rudner-3/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-01-21",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4535,7 +4535,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jalc-world-on-a-string/",
       "startDate": "2027-02-02",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4548,7 +4548,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/jeremy-jordan/",
       "startDate": "2027-02-04",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4561,7 +4561,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-bodyguard/",
       "startDate": "2027-02-16",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4574,7 +4574,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-bodyguard/",
       "startDate": "2027-02-17",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4587,7 +4587,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-bodyguard/",
       "startDate": "2027-02-18",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4600,7 +4600,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-bodyguard/",
       "startDate": "2027-02-19",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2027-01-02",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4613,7 +4613,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-bodyguard/",
       "startDate": "2027-02-20",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2027-01-02",
       "timeLabel": "2 PM and 8 PM PT",
       "status": "scheduled"
     },
@@ -4626,7 +4626,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/the-bodyguard/",
       "startDate": "2027-02-21",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2027-01-02",
       "timeLabel": "1 PM and 6:30 PM PT",
       "status": "scheduled"
     },
@@ -4639,7 +4639,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/david-foster-katherine-mcphee/",
       "startDate": "2027-02-12",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2027-01-02",
       "timeLabel": "8 PM PT",
       "status": "scheduled"
     },
@@ -4652,7 +4652,7 @@
       "sourceName": "McCallum Theatre",
       "url": "https://www.mccallumtheatre.org/productions/david-foster-katherine-mcphee/",
       "startDate": "2027-02-13",
-      "checkedAt": "2026-12-11",
+      "checkedAt": "2027-01-02",
       "timeLabel": "2 PM and 8 PM PT",
       "status": "scheduled"
     },
@@ -4665,7 +4665,7 @@
       "url": "https://www.mccallumtheatre.org/productions/sergio-bernal-dance-company/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-09",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4678,7 +4678,7 @@
       "url": "https://www.mccallumtheatre.org/productions/les-ballets-trockadero-de-monte-carlo/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-23",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4691,7 +4691,7 @@
       "url": "https://www.mccallumtheatre.org/productions/norm-lewis-cabaret/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-24",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "scheduleNote": "Lobby reception begins at 6 PM PT.",
       "status": "scheduled"
@@ -4705,9 +4705,10 @@
       "url": "https://www.mccallumtheatre.org/productions/london-symphony-orchestra/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-26",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7:30 PM PT",
-      "status": "scheduled"
+      "status": "scheduled",
+      "scheduleNote": "Preconcert talk at 6:30 PM PT. Venue lists subscription access only; check presenter for ticket availability."
     },
     {
       "id": "mccallum-london-symphony-orchestra-20270227",
@@ -4718,9 +4719,10 @@
       "url": "https://www.mccallumtheatre.org/productions/london-symphony-orchestra/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-27",
-      "checkedAt": "2026-12-12",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7:30 PM PT",
-      "status": "scheduled"
+      "status": "scheduled",
+      "scheduleNote": "Preconcert talk at 6:30 PM PT. Venue lists subscription access only; check presenter for ticket availability."
     },
     {
       "id": "mccallum-pacific-symphony-20270210",
@@ -4731,9 +4733,9 @@
       "url": "https://www.mccallumtheatre.org/productions/pacific-symphony-2/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-10",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7:30 PM PT",
-      "scheduleNote": "Presented by Palm Springs Friends of the Philharmonic. The venue currently lists subscription access only.",
+      "scheduleNote": "Preconcert talk at 6:30 PM PT. Presenter lists the subscription series as sold out; single-ticket waitlist available.",
       "status": "scheduled"
     },
     {
@@ -4745,7 +4747,7 @@
       "url": "https://www.mccallumtheatre.org/productions/lucie-arnaz/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-11",
-      "checkedAt": "2026-12-13",
+      "checkedAt": "2027-01-02",
       "timeLabel": "7 PM PT",
       "status": "scheduled"
     },
@@ -4823,7 +4825,7 @@
       "url": "https://www.mccallumtheatre.org/productions/nat-geo-concrete-jungle/",
       "sourceName": "McCallum Theatre",
       "startDate": "2027-02-07",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2027-01-02",
       "timeLabel": "3 PM PT",
       "status": "scheduled"
     },
